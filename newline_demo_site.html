@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Newline Limited | Bespoke Furniture Manufacturing — Nairobi, Kenya</title>
+<meta name="description" content="Newline Limited designs, manufactures and installs office furniture, kitchens, wardrobes and commercial interiors across Kenya since 1998. European quality standards, local craftsmanship, fully customized.">
+<meta property="og:title" content="Newline Limited — European Standards. Kenyan Craftsmanship.">
+<meta property="og:description" content="Bespoke office furniture, kitchens & interiors, manufactured in Nairobi since 1998.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%23181611'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia,serif' fill='%23c9964f' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#171512;
+    --ink-2:#221f1a;
+    --cream:#f7f3ec;
+    --cream-2:#efe8db;
+    --gold:#c9964f;
+    --gold-2:#e2b876;
+    --line:rgba(23,21,18,0.1);
+    --line-light:rgba(247,243,236,0.14);
+    --maxw:1240px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4{font-family:'Playfair Display',serif; font-weight:700; line-height:1.15; letter-spacing:-0.01em;}
+  a{color:inherit; text-decoration:none;}
+  img{display:block; width:100%; height:100%; object-fit:cover;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 32px;}
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px;
+    font-size:12.5px; letter-spacing:.22em; text-transform:uppercase;
+    color:var(--gold); font-weight:600; margin-bottom:18px;
+  }
+  .eyebrow::before{content:""; width:28px; height:1px; background:var(--gold);}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:15px 30px; border-radius:2px; font-weight:600; font-size:14.5px;
+    letter-spacing:.03em; cursor:pointer; border:1px solid transparent;
+    transition:all .25s ease; white-space:nowrap;
+  }
+  .btn-gold{background:var(--gold); color:#171512;}
+  .btn-gold:hover{background:var(--gold-2); transform:translateY(-2px);}
+  .btn-outline{border-color:var(--line-light); color:var(--cream);}
+  .btn-outline:hover{background:rgba(247,243,236,0.08); transform:translateY(-2px);}
+  .btn-outline-dark{border-color:var(--line); color:var(--ink);}
+  .btn-outline-dark:hover{background:rgba(23,21,18,0.05); transform:translateY(-2px);}
+
+  /* fade-in on scroll */
+  .reveal{opacity:0; transform:translateY(26px); transition:opacity .8s ease, transform .8s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  /* NAV */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    padding:22px 0; transition:all .35s ease;
+    background:transparent;
+  }
+  header.scrolled{
+    background:rgba(23,21,18,0.92); backdrop-filter:blur(10px);
+    padding:14px 0; box-shadow:0 8px 30px rgba(0,0,0,.2);
+  }
+  nav{display:flex; align-items:center; justify-content:space-between;}
+  .logo{display:flex; align-items:center; gap:10px; font-family:'Playfair Display',serif; font-weight:700; font-size:22px; color:var(--cream); letter-spacing:.02em;}
+  .logo .mark{
+    width:38px; height:38px; border-radius:6px; background:linear-gradient(145deg,var(--gold-2),var(--gold));
+    display:flex; align-items:center; justify-content:center; color:#171512; font-size:20px; font-weight:800;
+  }
+  .logo .sub{display:block; font-family:'Inter',sans-serif; font-weight:400; font-size:10px; letter-spacing:.18em; color:var(--gold-2); text-transform:uppercase; margin-top:1px;}
+  .navlinks{display:flex; align-items:center; gap:38px;}
+  .navlinks a{color:var(--cream); font-size:14px; font-weight:500; opacity:.85; transition:opacity .2s;}
+  .navlinks a:hover{opacity:1; color:var(--gold-2);}
+  .navcta{display:flex; align-items:center; gap:16px;}
+  .navcta .phone{color:var(--cream); font-size:14px; font-weight:600; opacity:.9;}
+  .hamburger{display:none; flex-direction:column; gap:5px; cursor:pointer; z-index:110;}
+  .hamburger span{width:24px; height:2px; background:var(--cream);}
+
+  /* HERO */
+  .hero{
+    position:relative; min-height:100vh; display:flex; align-items:center;
+    background:#100f0c;
+  }
+  .hero-bg{position:absolute; inset:0; z-index:0;}
+  .hero-bg img{width:100%; height:100%; object-fit:cover; opacity:.55;}
+  .hero-bg::after{
+    content:""; position:absolute; inset:0;
+    background:linear-gradient(180deg, rgba(16,15,12,.55) 0%, rgba(16,15,12,.35) 40%, rgba(16,15,12,.95) 100%),
+               linear-gradient(90deg, rgba(16,15,12,.9) 0%, rgba(16,15,12,.25) 55%);
+  }
+  .hero-content{position:relative; z-index:2; padding-top:120px; max-width:680px;}
+  .hero h1{font-size:clamp(31px,6vw,68px); color:var(--cream); margin-bottom:22px;}
+  .hero h1 em{font-style:normal; color:var(--gold-2);}
+  .hero p{font-size:18px; color:rgba(247,243,236,0.82); max-width:520px; margin-bottom:38px; font-weight:300;}
+  .hero-actions{display:flex; gap:16px; flex-wrap:wrap; margin-bottom:64px;}
+  .hero-stats{display:flex; gap:0; border-top:1px solid var(--line-light); padding-top:28px; max-width:600px;}
+  .hero-stats div{flex:1; padding-right:20px;}
+  .hero-stats .num{font-family:'Playfair Display',serif; font-size:30px; color:var(--gold-2); font-weight:700;}
+  .hero-stats .lbl{font-size:12px; color:rgba(247,243,236,.65); text-transform:uppercase; letter-spacing:.08em; margin-top:4px;}
+  .scroll-cue{position:absolute; bottom:34px; left:50%; transform:translateX(-50%); z-index:2; color:rgba(247,243,236,.55); font-size:11px; letter-spacing:.2em; text-transform:uppercase; display:flex; flex-direction:column; align-items:center; gap:8px;}
+  .scroll-cue .line{width:1px; height:34px; background:linear-gradient(var(--gold-2),transparent); animation:scrolldown 1.8s infinite;}
+  @keyframes scrolldown{0%{opacity:0; transform:scaleY(0); transform-origin:top;}40%{opacity:1; transform:scaleY(1); transform-origin:top;}60%{opacity:1; transform:scaleY(1); transform-origin:bottom;}100%{opacity:0; transform:scaleY(0); transform-origin:bottom;}}
+
+  /* SECTION generic */
+  section{padding:110px 0;}
+  .section-head{max-width:640px; margin-bottom:64px;}
+  .section-head.center{margin-left:auto; margin-right:auto; text-align:center;}
+  .section-head h2{font-size:clamp(30px,4vw,44px);}
+  .section-head p{font-size:16.5px; color:#57544d; margin-top:16px; font-weight:400;}
+
+  /* ABOUT */
+  .about{background:var(--cream);}
+  .about-grid{display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center;}
+  .about-imgs{position:relative; height:480px;}
+  .about-imgs .img-a{position:absolute; top:0; left:0; width:72%; height:78%; border-radius:4px; overflow:hidden; box-shadow:0 30px 60px -20px rgba(23,21,18,.35);}
+  .about-imgs .img-b{position:absolute; bottom:0; right:0; width:56%; height:52%; border-radius:4px; overflow:hidden; border:8px solid var(--cream); box-shadow:0 30px 60px -20px rgba(23,21,18,.4);}
+  .about-copy p{color:#4a463f; margin-bottom:18px; font-size:16px;}
+  .about-copy .lead{font-size:19px; color:var(--ink); font-weight:500; font-family:'Playfair Display',serif; margin-bottom:20px;}
+  .badge-row{display:flex; gap:28px; margin-top:34px; flex-wrap:wrap;}
+  .badge-row div{display:flex; align-items:center; gap:10px; font-size:13.5px; font-weight:600; color:#3c3931;}
+  .badge-row svg{flex-shrink:0;}
+
+  /* STATS STRIP */
+  .stats-strip{background:var(--ink); padding:56px 0;}
+  .stats-strip .wrap{display:grid; grid-template-columns:repeat(4,1fr); gap:20px;}
+  .stats-strip .stat{text-align:center; border-right:1px solid var(--line-light);}
+  .stats-strip .stat:last-child{border-right:none;}
+  .stats-strip .num{font-family:'Playfair Display',serif; font-size:40px; color:var(--gold-2); font-weight:700;}
+  .stats-strip .lbl{font-size:12.5px; color:rgba(247,243,236,.7); text-transform:uppercase; letter-spacing:.1em; margin-top:6px;}
+
+  /* PRODUCTS */
+  .products{background:var(--cream-2);}
+  .prod-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px;}
+  .prod-card{position:relative; border-radius:4px; overflow:hidden; height:340px; cursor:pointer; box-shadow:0 20px 40px -24px rgba(23,21,18,.3);}
+  .prod-card img{transition:transform .7s ease;}
+  .prod-card:hover img{transform:scale(1.08);}
+  .prod-card::after{content:""; position:absolute; inset:0; background:linear-gradient(0deg, rgba(16,15,12,.92) 0%, rgba(16,15,12,.25) 55%, rgba(16,15,12,0) 75%);}
+  .prod-card .body{position:absolute; left:0; right:0; bottom:0; padding:26px; z-index:2;}
+  .prod-card .tag{font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-2); font-weight:700; margin-bottom:8px; display:block;}
+  .prod-card h3{color:var(--cream); font-size:21px; margin-bottom:6px;}
+  .prod-card p{color:rgba(247,243,236,.75); font-size:13.5px; font-weight:300;}
+
+  /* WHY */
+  .why{background:var(--ink); color:var(--cream);}
+  .why .section-head p{color:rgba(247,243,236,.68);}
+  .why-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:28px;}
+  .why-card{padding:32px 26px; border:1px solid var(--line-light); border-radius:4px; transition:all .3s;}
+  .why-card:hover{background:rgba(247,243,236,.04); border-color:var(--gold);}
+  .why-card .ico{width:46px; height:46px; border-radius:50%; background:rgba(201,150,79,.15); display:flex; align-items:center; justify-content:center; margin-bottom:20px; color:var(--gold-2);}
+  .why-card h4{color:var(--cream); font-size:18px; margin-bottom:10px; font-family:'Playfair Display',serif;}
+  .why-card p{font-size:14px; color:rgba(247,243,236,.6); font-weight:300;}
+
+  /* GALLERY */
+  .gallery{background:var(--cream);}
+  .gal-grid{display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:150px; gap:14px;}
+  .gal-grid .g1{grid-column:span 2; grid-row:span 2;}
+  .gal-grid .g5{grid-column:span 2;}
+  .gal-item{border-radius:4px; overflow:hidden; position:relative;}
+  .gal-item img{transition:transform .6s ease;}
+  .gal-item:hover img{transform:scale(1.06);}
+
+  /* LEADERSHIP */
+  .lead-sec{background:var(--cream-2); padding:100px 0;}
+  .lead-card{background:var(--cream); border-radius:6px; padding:52px; display:grid; grid-template-columns:150px 1fr; gap:42px; align-items:center; box-shadow:0 30px 60px -30px rgba(23,21,18,.25);}
+  .lead-avatar{width:150px; height:150px; border-radius:50%; background:linear-gradient(150deg,var(--ink),#302c25); display:flex; align-items:center; justify-content:center; font-family:'Playfair Display',serif; font-size:52px; color:var(--gold-2); font-weight:700; border:3px solid var(--gold);}
+  .lead-card blockquote{font-family:'Playfair Display',serif; font-size:22px; font-style:italic; color:var(--ink); margin-bottom:18px; line-height:1.45;}
+  .lead-card .who{font-weight:700; font-size:15px;}
+  .lead-card .role{font-size:13px; color:var(--gold); text-transform:uppercase; letter-spacing:.08em; margin-top:2px;}
+
+  /* CONTACT */
+  .contact{background:var(--ink); color:var(--cream);}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:60px;}
+  .contact-info .section-head p{color:rgba(247,243,236,.65);}
+  .info-row{display:flex; gap:18px; padding:22px 0; border-bottom:1px solid var(--line-light);}
+  .info-row .ico{width:42px; height:42px; border-radius:50%; background:rgba(201,150,79,.15); display:flex; align-items:center; justify-content:center; color:var(--gold-2); flex-shrink:0;}
+  .info-row .lbl{font-size:11.5px; text-transform:uppercase; letter-spacing:.1em; color:var(--gold-2); font-weight:700; margin-bottom:4px;}
+  .info-row .val{font-size:15.5px; color:var(--cream);}
+  .info-row .val a:hover{color:var(--gold-2);}
+  .social-row{display:flex; gap:14px; margin-top:30px;}
+  .social-row a{width:42px; height:42px; border-radius:50%; border:1px solid var(--line-light); display:flex; align-items:center; justify-content:center; transition:all .25s;}
+  .social-row a:hover{background:var(--gold); border-color:var(--gold); color:#171512;}
+  .map-wrap{border-radius:6px; overflow:hidden; height:100%; min-height:420px; border:1px solid var(--line-light); position:relative;}
+  .map-wrap iframe{width:100%; height:100%; border:0; filter:grayscale(.3) contrast(1.1);}
+
+  /* FOOTER */
+  footer{background:#100f0c; padding:38px 0; border-top:1px solid var(--line-light);}
+  footer .wrap{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;}
+  footer p{font-size:13px; color:rgba(247,243,236,.5);}
+  footer .fl{display:flex; gap:26px;}
+  footer .fl a{font-size:13px; color:rgba(247,243,236,.5);}
+  footer .fl a:hover{color:var(--gold-2);}
+
+  /* fallback image blocks */
+  .imgfallback{
+    width:100%;height:100%;
+    background:linear-gradient(135deg,#2a2620,#4a3f2f 55%,#6b5a3f);
+    display:flex; align-items:center; justify-content:center; color:rgba(226,184,118,.55);
+  }
+
+  @media (max-width:980px){
+    .about-grid, .contact-grid{grid-template-columns:1fr; gap:40px;}
+    .about-imgs{height:360px; margin-bottom:10px;}
+    .prod-grid{grid-template-columns:repeat(2,1fr);}
+    .why-grid{grid-template-columns:repeat(2,1fr);}
+    .stats-strip .wrap{grid-template-columns:repeat(2,1fr); row-gap:28px;}
+    .stats-strip .stat{border-right:none; border-bottom:1px solid var(--line-light); padding-bottom:20px;}
+    .gal-grid{grid-template-columns:repeat(2,1fr); grid-auto-rows:130px;}
+    .lead-card{grid-template-columns:1fr; text-align:center; padding:36px;}
+    .lead-avatar{margin:0 auto;}
+  }
+  @media (max-width:760px){
+    .navlinks{display:none;}
+    .hamburger{display:flex;}
+    .navcta .phone{display:none;}
+    .prod-grid{grid-template-columns:1fr;}
+    .why-grid{grid-template-columns:1fr;}
+    .gal-grid{grid-template-columns:repeat(2,1fr);}
+    .gal-grid .g1{grid-column:span 2; grid-row:span 1;}
+    section{padding:74px 0;}
+    .hero-actions{flex-direction:column; align-items:stretch;}
+    .hero-actions .btn{justify-content:center;}
+    .hero-stats{flex-wrap:wrap; max-width:100%;}
+    .hero-stats div{flex:0 0 50%; padding-right:12px; margin-bottom:16px; min-width:0;}
+    .hero p{max-width:100%;}
+    .wrap{padding:0 22px;}
+  }
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="wrap">
+    <nav>
+      <a href="#top" class="logo"><span class="mark">N</span><span>NEWLINE<span class="sub">Limited · Est. 1998</span></span></a>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Craftsmanship</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="navcta">
+        <span class="phone">+254 722 819 552</span>
+        <a href="#contact" class="btn btn-gold">Request a Quote</a>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div id="mobileMenu" style="position:fixed;inset:0;background:#171512;z-index:99;display:none;flex-direction:column;align-items:center;justify-content:center;gap:34px;">
+  <a href="#about" class="mm-link" style="color:#f7f3ec;font-family:'Playfair Display',serif;font-size:26px;">About</a>
+  <a href="#products" class="mm-link" style="color:#f7f3ec;font-family:'Playfair Display',serif;font-size:26px;">Products</a>
+  <a href="#gallery" class="mm-link" style="color:#f7f3ec;font-family:'Playfair Display',serif;font-size:26px;">Craftsmanship</a>
+  <a href="#leadership" class="mm-link" style="color:#f7f3ec;font-family:'Playfair Display',serif;font-size:26px;">Leadership</a>
+  <a href="#contact" class="mm-link" style="color:#f7f3ec;font-family:'Playfair Display',serif;font-size:26px;">Contact</a>
+</div>
+
+<section class="hero" id="top">
+  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1800&q=80" alt="Modern furniture manufacturing" onerror="this.parentElement.innerHTML='<div class=imgfallback></div>'"></div>
+  <div class="wrap">
+    <div class="hero-content">
+      <div class="eyebrow" style="color:#e2b876">Nairobi, Kenya · Since 1998</div>
+      <h1>European Standards.<br><em>Kenyan Craftsmanship.</em></h1>
+      <p>Newline Limited designs, manufactures and installs office furniture, kitchens, wardrobes and commercial interiors — built in our own Nairobi factory, customized to every space.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-gold">Get a Free Consultation</a>
+        <a href="#products" class="btn btn-outline">Explore Our Work</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="num">27+</div><div class="lbl">Years in Business</div></div>
+        <div><div class="num">125+</div><div class="lbl">Skilled Craftspeople</div></div>
+        <div><div class="num">6</div><div class="lbl">Product Categories</div></div>
+        <div><div class="num">100%</div><div class="lbl">Made in Nairobi</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>Scroll</span><div class="line"></div></div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-imgs reveal">
+      <div class="img-a"><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1000&q=80" alt="Newline furniture factory floor" onerror="this.parentElement.innerHTML='<div class=imgfallback></div>'"></div>
+      <div class="img-b"><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=80" alt="Custom furniture detail" onerror="this.parentElement.innerHTML='<div class=imgfallback></div>'"></div>
+    </div>
+    <div class="about-copy reveal">
+      <div class="eyebrow">About Newline</div>
+      <h2 style="margin-bottom:22px;">Structured manufacturing, built for how Kenya works.</h2>
+      <p class="lead">From a small Nairobi workshop in 1998 to a 125-person factory on Mombasa Road — we build furniture the way developments actually need it: standardized, modular, and fast to specify.</p>
+      <p>Newline manufactures under European quality standards while keeping every job fully customizable to the client's space, budget and brief — from single offices to full residential and commercial developments.</p>
+      <p>Every piece — desks, kitchens, wardrobes, hotel and home furniture — is designed, cut, assembled and finished in-house, so quality and lead times stay in our control from first sketch to final install.</p>
+      <div class="badge-row">
+        <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9964f" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>European quality standards</div>
+        <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9964f" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Full local customization</div>
+        <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9964f" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>In-house factory, Mombasa Rd</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stats-strip">
+  <div class="wrap">
+    <div class="stat"><div class="num">1998</div><div class="lbl">Company Founded</div></div>
+    <div class="stat"><div class="num">125+</div><div class="lbl">People Employed</div></div>
+    <div class="stat"><div class="num">2.1K</div><div class="lbl">Industry Network</div></div>
+    <div class="stat"><div class="num">Est.</div><div class="lbl">Nairobi Manufactured</div></div>
+  </div>
+</div>
+
+<section class="products" id="products">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center;">What We Build</div>
+      <h2>Six disciplines. One factory.</h2>
+      <p>Every category below is designed, manufactured and installed by our own Nairobi team — no subcontracted guesswork.</p>
+    </div>
+    <div class="prod-grid">
+      <div class="prod-card reveal">
+        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=80" alt="Office furniture" onerror="this.outerHTML='<div class=imgfallback></div>'">
+        <div class="body"><span class="tag">01</span><h3>Office &amp; Corporate Furniture</h3><p>Executive desks, workstations, reception &amp; seating.</p></div>
+      </div>
+      <div class="prod-card reveal">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Kitchen cabinets" onerror="this.outerHTML='<div class=imgfallback></div>'">
+        <div class="body"><span class="tag">02</span><h3>Kitchen &amp; Wardrobe Cabinets</h3><p>European-themed kitchens, custom bedroom storage.</p></div>
+      </div>
+      <div class="prod-card reveal">
+        <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=900&q=80" alt="Home and hotel furniture" onerror="this.outerHTML='<div class=imgfallback></div>'">
+        <div class="body"><span class="tag">03</span><h3>Home &amp; Hotel Furniture</h3><p>TV units, sofas, beds &amp; dining sets.</p></div>
+      </div>
+      <div class="prod-card reveal">
+        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="Commercial interiors" onerror="this.outerHTML='<div class=imgfallback></div>'">
+        <div class="body"><span class="tag">04</span><h3>Commercial Interiors</h3><p>Offices, hospitals, restaurants &amp; schools.</p></div>
+      </div>
+      <div class="prod-card reveal">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80" alt="Design and consultancy" onerror="this.outerHTML='<div class=imgfallback></div>'">
+        <div class="body"><span class="tag">05</span><h3>Design &amp; Consultancy</h3><p>Custom residential &amp; commercial space planning.</p></div>
+      </div>
+      <div class="prod-card reveal">
+        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80" alt="Building products" onerror="this.outerHTML='<div class=imgfallback></div>'">
+        <div class="body"><span class="tag">06</span><h3>Building &amp; House Products</h3><p>Wall claddings, doors &amp; laminated flooring.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Why Newline</div>
+      <h2>Manufacturing you can build a development on.</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/></svg></div>
+        <h4>European Standards</h4><p>Grade E1 boards, precision edging &amp; hardware benchmarked against European manufacturing norms.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10M18 20V4M6 20v-6"/></svg></div>
+        <h4>25+ Years in Kenya</h4><p>Since 1998 — one of Nairobi's longest-running furniture manufacturers.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></div>
+        <h4>In-House Factory</h4><p>125+ person production floor on Mombasa Road — full control from cut to install.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21v-7M4 10V3M12 21v-11M12 6V3M20 21v-5M20 12V3"/><circle cx="4" cy="12" r="2"/><circle cx="12" cy="8" r="2"/><circle cx="20" cy="14" r="2"/></svg></div>
+        <h4>Fully Customized</h4><p>Every job specified to the client's brief — not a fixed catalogue.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Craftsmanship</div>
+      <h2>From the factory floor.</h2>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-item g1"><img src="https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?auto=format&fit=crop&w=1000&q=80" alt="Factory production" onerror="this.parentElement.innerHTML='<div class=imgfallback></div>'"></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=600&q=80" alt="Modern office chairs" onerror="this.parentElement.innerHTML='<div class=imgfallback></div>'"></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80" alt="Executive desk" onerror="this.parentElement.innerHTML='<div class=imgfallback></div>'"></div>
+      <div class="gal-item g5"><img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=1000&q=80" alt="Custom kitchen" onerror="this.parentElement.innerHTML='<div class=imgfallback></div>'"></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=600&q=80" alt="Wardrobe interior" onerror="this.parentElement.innerHTML='<div class=imgfallback></div>'"></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=600&q=80" alt="Living room furniture" onerror="this.parentElement.innerHTML='<div class=imgfallback></div>'"></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=600&q=80" alt="Office interior" onerror="this.parentElement.innerHTML='<div class=imgfallback></div>'"></div>
+    </div>
+  </div>
+</section>
+
+<section class="lead-sec" id="leadership">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center;">Leadership</div>
+      <h2>Led from the factory floor, not a boardroom.</h2>
+    </div>
+    <div class="lead-card reveal">
+      <div class="lead-avatar">OY</div>
+      <div>
+        <blockquote>"We don't sell a catalogue — we manufacture to the brief. That's what 27 years on Mombasa Road has taught us: standardize the process, customize the outcome."</blockquote>
+        <div class="who">Onder Yıldız</div>
+        <div class="role">Managing Director, Newline Limited</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <div class="section-head">
+        <div class="eyebrow">Get In Touch</div>
+        <h2>Let's specify your next project.</h2>
+        <p>Visit the factory, call the showroom, or send us your brief — we'll come back with a scope and a price.</p>
+      </div>
+      <div class="info-row">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><div class="lbl">Factory &amp; Showroom</div><div class="val">WSBP Godown 33–34–35, Off Mombasa Road, Nairobi, Kenya</div></div>
+      </div>
+      <div class="info-row">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+        <div><div class="lbl">Phone / WhatsApp</div><div class="val"><a href="tel:+254713235559">+254 713 235 559</a> &nbsp;·&nbsp; <a href="tel:+254713235563">+254 713 235 563</a></div></div>
+      </div>
+      <div class="info-row">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></div>
+        <div><div class="lbl">Email</div><div class="val"><a href="mailto:newline@newline.co.ke">newline@newline.co.ke</a></div></div>
+      </div>
+      <div class="info-row">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20 15.3 15.3 0 010-20z"/></svg></div>
+        <div><div class="lbl">Web</div><div class="val"><a href="https://newline.co.ke" target="_blank" rel="noopener">newline.co.ke</a></div></div>
+      </div>
+      <div class="social-row">
+        <a href="https://www.instagram.com/newline_ltd/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="https://www.linkedin.com/company/newline-limited-nairobi-kenya/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      </div>
+    </div>
+    <div class="map-wrap reveal">
+      <iframe src="https://www.google.com/maps?q=Newline+Limited+Factory,+Mombasa+Road,+Nairobi&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; <span id="yr"></span> Newline Limited. All rights reserved. WSBP Godown 33–34–35, Off Mombasa Road, Nairobi.</p>
+    <div class="fl">
+      <a href="#top">Back to top</a>
+      <a href="https://newline.co.ke" target="_blank" rel="noopener">newline.co.ke</a>
+      <a href="mailto:newline@newline.co.ke">newline@newline.co.ke</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 40){ header.classList.add('scrolled'); } else { header.classList.remove('scrolled'); }
+  });
+  var hamburger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', function(){
+    mobileMenu.style.display = mobileMenu.style.display === 'flex' ? 'none' : 'flex';
+  });
+  document.querySelectorAll('.mm-link').forEach(function(l){
+    l.addEventListener('click', function(){ mobileMenu.style.display='none'; });
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); } });
+  }, {threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+</script>
+</body>
+</html>
